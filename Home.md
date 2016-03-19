@@ -4,9 +4,10 @@ This repository is the demo code of the WordBench Kyoto session.
 This codes will install jenkins to vccw.
 
 
-# (1) Download
+## (1) Download
 
-# (2) Install
+## (2) Install
+<pre>
 vccw
 ├── provision
 │   ├── cookbooks
@@ -25,15 +26,16 @@ vccw
 ├── spec
 │   └── default
 └── www
+</pre>
 
-# (3) Edit Vagrantfile
-
-`    chef.add_recipe 'wpcli'`
-    `chef.add_recipe 'wpcli::install'`
-    `if true != _conf['disable_vccw_cookbook']`
-      `chef.add_recipe 'vccw'`
-    `end`
-    `chef.add_recipe 'wp-jenkins'  #*** Add *** `
-
+## (3) Edit Vagrantfile
+<pre>
+chef.add_recipe 'wpcli'
+chef.add_recipe 'wpcli::install'
+if true != _conf['disable_vccw_cookbook']
+  chef.add_recipe 'vccw'
+end
+chef.add_recipe 'wp-jenkins'  #*** Add ***
+</pre>
 
 
