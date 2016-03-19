@@ -38,4 +38,8 @@ end
 chef.add_recipe 'wp-jenkins'       #******************  Add
 </pre>
 
+## (4) Command
+<pre>
+vagrant provision
+</pre>
 
