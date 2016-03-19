@@ -17,7 +17,7 @@ vccw
 │       │   ├── recipes
 │       │   └── templates
 │       │       └── default
-│       ├── wp-jenkins        <--------------- [into this directory]
+│       ├── wp-jenkins        < --------------- [into this directory]
 │       │   ├── attributes
 │       │   ├── recipes
 │       │   └── templates
@@ -35,7 +35,7 @@ chef.add_recipe 'wpcli::install'
 if true != _conf['disable_vccw_cookbook']
   chef.add_recipe 'vccw'
 end
-chef.add_recipe 'wp-jenkins'  #<--------------- Add
+chef.add_recipe 'wp-jenkins'  #< --------------- Add
 </pre>
 
 
